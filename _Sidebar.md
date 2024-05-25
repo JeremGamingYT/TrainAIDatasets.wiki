@@ -1,7 +1,7 @@
 # Sidebar
 
 ## [Home](./Home)
-## [Introduction to CSV Files](./Introduction)
-## [Reading CSV Files](./Reading-CSV-Files)
-## [Writing CSV Files](./Writing-CSV-Files)
-## [Common Issues and Tips](./Common-Issues-and-Tips)
+## [Introduction to CSV Files](https://github.com/JeremGamingYT/TrainAIDatasets/wiki/Introduction-to-CSV)
+## [Reading CSV Files](https://github.com/JeremGamingYT/TrainAIDatasets/wiki/Reading-CSV-Files)
+## [Writing CSV Files](https://github.com/JeremGamingYT/TrainAIDatasets/wiki/Writing-CSV-Files)
+## [Common Issues and Tips](https://github.com/JeremGamingYT/TrainAIDatasets/wiki/Common-Issues-and-Tips)
