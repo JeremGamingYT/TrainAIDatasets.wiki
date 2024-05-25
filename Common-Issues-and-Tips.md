@@ -1,5 +1,3 @@
-### **Common Issues and Tips**
-
 Working with CSV files can sometimes lead to issues. Here are some common problems and tips to resolve them:
 
 ## Common Issues
