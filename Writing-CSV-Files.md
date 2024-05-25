@@ -1,5 +1,3 @@
-### **Writing CSV Files**
-
 Writing data to CSV files can be done using various tools and programming languages. Here are some common methods:
 
 ## Using Excel
